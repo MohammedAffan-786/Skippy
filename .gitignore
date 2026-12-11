@@ -1,0 +1,12 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# Node / Vite
+node_modules/
+frontend/dist/
+
+# Vercel
+.vercel/
